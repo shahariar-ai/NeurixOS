@@ -1,0 +1,18 @@
+# Environments
+venv/
+__pycache__/
+*.pyc
+
+# Secrets — never commit real API keys
+.env
+
+# Local data
+data/
+config/*.key
+config/icon.ico
+
+# Build artifacts
+build/
+dist/
+installer_output/
+*.spec

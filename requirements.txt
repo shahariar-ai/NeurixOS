@@ -1,0 +1,15 @@
+customtkinter
+pillow
+requests
+python-dotenv
+cryptography
+pystray
+keyboard
+python-docx
+openpyxl
+python-pptx
+PyPDF2
+SpeechRecognition
+pyttsx3
+schedule
+pyaudio
